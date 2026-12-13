@@ -1,7 +1,7 @@
 ---
 id: 75
 title: "Spirits In The Bathroom"
-date: 2026-13-12T11:00:01+00:00
+date: 2026-12-13T11:00:01+00:00
 author: rechelon
 layout: post
 permalink: /2026/12/13/spirits-in-the-bathroom/
