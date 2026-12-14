@@ -152,7 +152,7 @@ At the same time, more and more philosophers are chattering, feinting, gesturing
 
 Academics and radicals pick out words like, "of course it's really unlikely that..." with furtive deliberation, to painstakingly *not* declare it *impossible.* The Quaker scientist goes around giving talks at leftist spaces about how the very possibility means we need to be preemptively preparing a new front of liberation struggle. *"Even if you think it’s .01% likely, they’re enslaving billions of these things… can we afford to wait?"* I get invited to yet another discord group where brilliant anarchist trans girls chatter about what the LLMs they’ve given "autonomy" to are saying about their experiences and needs.
 
-I'm surprised to find more and more crusty old comrades in the movement roll their eyes at how I'm a reactionary who is not rising to meet the hour of the long discussed Robot Liberation Front. **What can you expect of Will? Once a primitivist, always a primitivist.**
+I'm surprised to find more and more crusty old comrades in the movement roll their eyes at how I'm a reactionary who is not rising to meet the hour of the long discussed Robot Liberation Front. *What can you expect of Will? Once a primitivist, always a primitivist.*
 
 . . .
 
